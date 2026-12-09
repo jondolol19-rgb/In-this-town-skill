@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: in-this-town
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: YOUTUBE_CHANNEL_ID
+        value: UCFzy6REJHqg0mJaFo4McRiQ
+      - key: CHANNEL_NAME
+        value: In This Town
+      - key: SKILL_VERSION
+        value: V2.5 MASTER
+      - key: DRIVE_FILE_ID
+        value: 1WolNHiPEGrBkmc4RkVxjxKTUXPr6D_mp
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REDIRECT_URI
+        sync: false
